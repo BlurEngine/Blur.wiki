@@ -1,5 +1,7 @@
 Welcome to the Blur wiki!
 
+# Introduction
+
 Blur, also known as BlurEngine, is a Minecraft Bukkit plugin that enables modular configuration to a Bukkit server. Blur enables the ability to control a Minecraft server without the need to write programs. This is made possible by the architecture of Blur - it operates through sessions that contain modules.
 
 A Blur Session is the root of Blur's potential. It essentially helps encapsulate behaviour and apply it to the entities involved in the session. This is very crucial for mini-games to ensure consistent and expected behaviour with every time the level is setup. The behaviour, and full experience, of Blur comes from the modules applied to the session.
