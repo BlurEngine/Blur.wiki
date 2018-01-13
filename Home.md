@@ -10,5 +10,5 @@ A Blur module is computer code written by a programmer that is referred to by na
 
 The idea of Blur came from the struggle of running a paintball mini-game Minecraft server. The paintball project has been alive for many years, and still runs code written since the early days. The problem became apparent as every new gameplay feature was being added and features to control those features on top of that. Blur strives to solve that problem by isolating features on their own such that no feature unnecessarily depends on another. It achieves this by forcing features to be split into modules, and manually stating which modules to include.
 
-Modules are made most effective when configuration for it is implemented. It's easily done via the framework provided that not doing it would be considered more of a hassle, because the disability in flexibility.
+Modules are made most effective when configuration for it is implemented. It's easily done via the framework provided that not doing it would be considered more of a hassle due to the loss of flexibility.
 
