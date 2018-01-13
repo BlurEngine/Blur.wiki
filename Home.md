@@ -5,3 +5,10 @@ Blur, also known as BlurEngine, is a Minecraft Bukkit plugin that enables modula
 A Blur Session is the root to Blur's potential. It essentially helps encapsulate behaviour and apply it to the entities involved in the session. This is very crucial for mini-games to ensure consistent and expected behaviour with every time the level is setup. The behaviour, and full experience, of Blur comes from the modules applied to the session.
 
 A Blur module is computer code written by a programmer that is referred to by name, e.g. `WorldProtect`. Being able to identify modules by name allows the Blur end users to easily import modules into their session configuration and further extend the behaviour and possibilities of the experience. Module configuration is expressed via [YAML](http://yaml.org/) file format configuration through a file called `blur.yml`.
+
+# Behind Blur
+
+The idea of Blur came from the struggle of running a paintball mini-game Minecraft server. The paintball project has been alive for many years, and still runs code written since the early days. The problem became apparent as every new gameplay feature was being added and features to control those features on top of that. Blur strives to solve that problem by isolating features on their own such that no feature unnecessarily depends on another. It achieves this by forcing features to be split into modules, and manually stating which modules to include.
+
+Modules are made most effective when configuration for it is implemented. It's easily done via the framework provided that not doing it would be considered more of a hassle, because the disability in flexibility.
+
