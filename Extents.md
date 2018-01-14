@@ -1,6 +1,6 @@
 Extents are exactly what it says on the lid: a certain extent of the world. Extents can be defined in many shapes and forms. The power of Extents ranges from creating spawn points to control points (_TF2 Style!_) to just a simple boundary players can't leave
 
-On their own, Extents are useless, they must be used in conjunction with other Modules that accept Extents. An example of such a module would be the [Boundaries Module](/modules/boundaries).
+On their own, Extents are useless, they must be used in conjunction with other Modules that accept Extents. An example of such a module would be the [[Boundaries Module|boundaries]].
 
 Extents can be defined using the **Extents** module. The following is how the Extents module can be defined:
 ```yaml
