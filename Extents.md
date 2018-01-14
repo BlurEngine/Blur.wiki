@@ -30,7 +30,7 @@ auto-circle:
 | base | Base point of circle |
 | radius | Radius of circle |
 | points | How many points to generate for extent |
-| offset-angle| Offset angle rotation for points |
+| offset-angle| Offset angle rotation for points in degrees |
 
 ## Block
 The **Block** Extent allows for the definition of an Extent which spans over only one single Minecraft Block. The Extent actually spans from the rounded down coordinates to the rounded up coordinates, effectively the whole block. Block takes a value of a **String** (or a single-entry **Map** with String value). The String defines the three components that represent the coordinates of the block in the form of *X*,*Y*,*Z*.
